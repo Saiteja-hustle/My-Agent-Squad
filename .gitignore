@@ -1,0 +1,9 @@
+.env
+.env.*
+auth.json
+*.db
+*.db-*
+memories/
+sessions/
+logs/
+__pycache__/

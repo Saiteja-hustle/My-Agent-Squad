@@ -1,0 +1,13 @@
+model:
+  default: upstage/solar-mini-4-5:free
+  provider: nous
+platforms:
+  discord:
+    enabled: true
+    home_channel:
+      platform: discord
+      chat_id: 'DISCORD_CHANNEL_ID'
+      thread_id: 'DISCORD_THREAD_ID'
+      user_id: 'DISCORD_USER_ID'
+cron:
+  mirror_delivery: true

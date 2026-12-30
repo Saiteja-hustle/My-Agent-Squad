@@ -1,0 +1,7 @@
+{
+  "name": "midday-coach",
+  "schedule": "30 12 * * *",
+  "skill": "workout-coach",
+  "deliver": "discord",
+  "prompt": "Do step 1 of Midday planning in the workout-coach skill, then wait."
+}
